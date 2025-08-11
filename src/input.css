@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+
+
+  /* Colors */
+  --color-primary: #14b8a6;
+  --color-dark: #0f172a;
+  --color-secondary: #64748b;
+  --container-padding: 1rem; /* sama dengan 16px */
+
+  /* Breakpoint custom untuk container */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1320px; /* custom */
+}
+body {
+    font-family: 'Inter', sans-serif;
+}
